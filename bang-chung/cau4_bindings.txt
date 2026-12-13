@@ -1,0 +1,9 @@
+source_name	destination_name
+	thoi-khoa-bieu
+	hoc-phi
+	thong-ke
+	email
+dang-ky	hoc-phi
+dang-ky	email
+dang-ky	thong-ke
+dang-ky	thoi-khoa-bieu

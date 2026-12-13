@@ -1,0 +1,13 @@
+--- Học phí tắt, gửi 2 thông báo rồi restart RabbitMQ ---
+[Đăng ký] Đã gửi 75ccb2a5-a87b-40b6-a8bb-0a58873bb628: SV SV005 đăng ký INT2000 (3 TC)
+[Đăng ký] Đã gửi 88c42b6f-0212-465b-88d8-5f1d9ea5dd30: SV SV005 đăng ký INT2001 (2 TC)
+Trước restart:
+name	durable	messages
+hoc-phi	true	2
+Sau restart:
+name	durable	messages
+hoc-phi	true	2
+[Học phí] Đơn giá 500,000 đ/TC, có chống trùng.
+[Học phí] Đang nghe queue 'hoc-phi' (durable). Ctrl+C để thoát.
+[Học phí] SV SV005 + INT2000: 3 TC × 500,000 = 1,500,000 đ -> tổng 1,500,000 đ  [mã 75ccb2a5]
+[Học phí] SV SV005 + INT2001: 2 TC × 500,000 = 1,000,000 đ -> tổng 2,500,000 đ  [mã 88c42b6f]

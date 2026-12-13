@@ -1,0 +1,4 @@
+queue_name	channel_pid
+chung	<rabbit@e4555b665548.1797179163.1177.0>
+chung	<rabbit@e4555b665548.1797179163.1176.0>
+chung	<rabbit@e4555b665548.1797179163.1175.0>

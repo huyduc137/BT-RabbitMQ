@@ -1,0 +1,2 @@
+name	messages
+(không có queue nào: queue tạm đã bị xoá khi Học phí tắt, exchange fanout không có queue gắn -> 5 message bị bỏ)
